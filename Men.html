@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Men</title>
+
+    <link rel="icon" href="Images/Men-Dress-1 (1).jpg">
+    <link rel="stylesheet" href="Men.css">
+
+    <style>
+        .item-price-new {
+            padding: 6px 10px;
+            background-color: orangered;
+            border: none;
+            border-radius: 4px;
+            color: white;
+        }
+
+        .item-price-new:hover {
+            background-color: green;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="nav-logo">
+        <img id="logo" src="Images/Logo.png" alt="Image Not Available" />
+        <p>OutfitHub</p>
+    </div>
+
+    <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Men.html">Men</a></li>
+        <li><a href="Women.html">Women</a></li>
+        <li><a href="Kids.html">Kids</a></li>
+    </ul>
+
+    <div class="mode">
+        <div id="toggle-btn" onclick="change_mode()">
+            <div id="toggle"></div>
+        </div>
+    </div>
+
+    <div class="nav-login-cart">
+        <a href="Login Page.html"><button>Login</button></a>
+        <a href="Cart.html">
+            <img id="cart-icon" src="Images/Cart Icon.jpg" alt="Image Not Available" />
+        </a>
+        <div id="cart-count"></div>
+    </div>
+</div>
+
+<div class="men-category">
+    <img id="banner" src="Images/Men-Banner.jpg" alt="Image Not Available">
+    <hr>
+
+    <div class="items">
+
+        <!-- Item 1 -->
+        <div class="item" data-id="1" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-1 (1).jpg" alt="Image Not Available" />
+            <p>T-shirt</p>
+            <div class="item-prices">
+                <button class="item-price-new">50 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="item" data-id="2" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-2.jpg" alt="Image Not Available" />
+            <p>White shirt</p>
+            <div class="item-prices">
+                <button class="item-price-new">34 USD</button>
+                <div class="item-price-old">50 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="item" data-id="3" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-3.jpg" alt="Image Not Available" />
+            <p>Flower shirts</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">80 USD</div>
+            </div>
+        </div>
+
+        <!-- Add remaining items same pattern -->
+
+    <!-- Item 4 -->
+<div class="item" data-id="4" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-4.jpg" alt="Image Not Available" />
+    <p>Multicolor Casual Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">40 USD</button>
+        <div class="item-price-old">55 USD</div>
+    </div>
+</div>
+
+<!-- Item 5 -->
+<div class="item" data-id="5" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-5.jpg" alt="Image Not Available" />
+    <p>Classic Blue Denim Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">34 USD</button>
+        <div class="item-price-old">75 USD</div>
+    </div>
+</div>
+
+<!-- Item 6 -->
+<div class="item" data-id="6" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-6.jpg" alt="Image Not Available" />
+    <p>Slim Fit Black Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">34 USD</button>
+        <div class="item-price-old">75 USD</div>
+    </div>
+</div>
+
+<!-- Item 7 -->
+<div class="item" data-id="7" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-7.jpg" alt="Image Not Available" />
+    <p>Checked Casual Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">34 USD</button>
+        <div class="item-price-old">75 USD</div>
+    </div>
+</div>
+
+<!-- Item 8 -->
+<div class="item" data-id="8" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-8.jpg" alt="Image Not Available" />
+    <p>Printed Summer Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">34 USD</button>
+        <div class="item-price-old">75 USD</div>
+    </div>
+</div>
+
+<!-- Item 9 -->
+<div class="item" data-id="9" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-9.jpg" alt="Image Not Available" />
+    <p>Striped Formal Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">34 USD</button>
+        <div class="item-price-old">75 USD</div>
+    </div>
+</div>
+
+<!-- Item 10 -->
+<div class="item" data-id="10" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-10.jpg" alt="Image Not Available" />
+    <p>Casual Cotton Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">34 USD</button>
+        <div class="item-price-old">75 USD</div>
+    </div>
+</div>
+
+<!-- Item 11 -->
+<div class="item" data-id="11" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-11.jpg" alt="Image Not Available" />
+    <p>Layered White & Red Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">65 USD</button>
+        <div class="item-price-old">85 USD</div>
+    </div>
+</div>
+
+<!-- Item 12 -->
+<div class="item" data-id="12" onclick="go_to_product_details(this)">
+    <img src="Images/Men-Dress-12.jpg" alt="Image Not Available" />
+    <p>Premium White Formal Shirt</p>
+    <div class="item-prices">
+        <button class="item-price-new">75 USD</button>
+        <div class="item-price-old">95 USD</div>
+    </div>
+</div>
+
+</div>
+
+<div class="footer">
+    <div class="footer-logo">
+        <img id="logo" src="Images/Logo.png" alt="Image Not Available" />
+        <p>OutfitHub</p>
+    </div>
+
+    <ul class="socials">
+        <li>
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="Images/Instagram Logo.jpg" />
+            </a>
+        </li>
+        <li>
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="Images/Facebook Logo.jpg" />
+            </a>
+        </li>
+        <li>
+            <a href="https://x.com/" target="_blank">
+                <img src="Images/Twitter Logo.jpg" />
+            </a>
+        </li>
+    </ul>
+
+    <hr />
+
+    <p id="copyright">
+        © <a href="https://github.com/" target="_blank">subrahmanya</a>
+    </p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

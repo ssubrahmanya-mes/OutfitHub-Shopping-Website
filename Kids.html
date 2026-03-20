@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kids</title>
+
+    <link rel="icon" href="Images/Kids-Dress-1 (1).jpg">
+    <link rel="stylesheet" href="Kids.css">
+
+    <style>
+        .item-price-new {
+            padding: 6px 10px;
+            background-color: orangered;
+            border: none;
+            border-radius: 4px;
+            color: white;
+        }
+
+        .item-price-new:hover {
+            background-color: green;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="nav-logo">
+        <img id="logo" src="Images/Logo.png" alt="Image Not Available" />
+        <p>OutfitHub</p>
+    </div>
+
+    <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Men.html">Men</a></li>
+        <li><a href="Women.html">Women</a></li>
+        <li><a href="Kids.html">Kids</a></li>
+    </ul>
+
+    <div class="mode">
+        <div id="toggle-btn" onclick="change_mode()">
+            <div id="toggle"></div>
+        </div>
+    </div>
+
+    <div class="nav-login-cart">
+        <a href="Login Page.html"><button>Login</button></a>
+        <a href="Cart.html">
+            <img id="cart-icon" src="Images/Cart Icon.jpg" alt="Image Not Available" />
+        </a>
+        <div id="cart-count"></div>
+    </div>
+</div>
+
+<!-- CATEGORY -->
+<div class="kids-category">
+    <img id="banner" src="Images/Kids-Banner.jpg" alt="Image Not Available">
+    <hr>
+
+    <div class="items">
+
+        <!-- Item 25 -->
+        <div class="item" data-id="25" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-1 (1).jpg" />
+            <p>Kids Casual T-shirt</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 26 -->
+        <div class="item" data-id="26" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-2.jpg" />
+            <p>Kids Printed Shirt</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 27 -->
+        <div class="item" data-id="27" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-3.jpg" />
+            <p>Kids Floral Dress</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 28 -->
+        <div class="item" data-id="28" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-4.jpg" />
+            <p>Kids Party Wear</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 29 -->
+        <div class="item" data-id="29" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-5.jpg" />
+            <p>Kids Denim Outfit</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 30 -->
+        <div class="item" data-id="30" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-6.jpg" />
+            <p>Kids Summer Wear</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 31 -->
+        <div class="item" data-id="31" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-7.jpg" />
+            <p>Kids Checked Shirt</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 32 -->
+        <div class="item" data-id="32" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-8.jpg" />
+            <p>Kids Stylish Outfit</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 33 -->
+        <div class="item" data-id="33" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-9.jpg" />
+            <p>Kids Party Dress</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <!-- Item 34 -->
+        <div class="item" data-id="34" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-10.jpg" />
+            <p>Kids Cotton Wear</p>
+            <div class="item-prices">
+                <button class="item-price-new">55 USD</button>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+       
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <div class="footer-logo">
+        <img id="logo" src="Images/Logo.png" />
+        <p>OutfitHub</p>
+    </div>
+
+    <ul class="socials">
+        <li><a href="https://www.instagram.com/" target="_blank"><img src="Images/Instagram Logo.jpg"></a></li>
+        <li><a href="https://www.facebook.com/" target="_blank"><img src="Images/Facebook Logo.jpg"></a></li>
+        <li><a href="https://x.com/" target="_blank"><img src="Images/Twitter Logo.jpg"></a></li>
+    </ul>
+
+    <hr>
+
+    <p>© <a href="https://github.com/" target="_blank">subrahmanya</a></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

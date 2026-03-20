@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>OutfitHub</title>
+
+    <link rel="icon" href="Images/outfithub.png">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="nav-logo">
+
+            <img id="logo" src="Images/logo.png" alt="Image Not Available" />
+
+            <p>OutfitHub</p>
+
+        </div>
+
+        <ul class="nav-menu">
+
+            <a href="index.html">
+
+                <li id='link-1'>Home</li>
+
+            </a>
+
+            <a href="Men.html">
+
+                <li id='link-2'>Men</li>
+
+            </a>
+
+            <a href="Women.html">
+
+                <li id='link-3'>Women</li>
+
+            </a>
+
+            <a href="Kids.html">
+
+                <li id='link-4'>Kids</li>
+
+            </a>
+
+        </ul>
+
+        <div class="mode">
+
+            <div id="toggle-btn" onclick="change_mode()">
+
+                <div id="toggle"></div>
+
+            </div>
+
+        </div>
+
+        <div class="nav-login-cart">
+
+            <a href="Login Page.html">
+
+                <button>Log In</button>
+
+            </a>
+
+            <a href="Cart.html">
+
+                <img id='cart-icon' src="Images/Cart Icon.jpg" alt="Image Not Available" />
+
+            </a>
+
+            <div id="cart-count"></div>
+
+        </div>
+
+    </div>
+
+    <div class="introduction">
+
+        <div class="introduction-left">
+
+            <h1>New Collections For Everyone</h1>
+
+            <br /> <br />
+
+            <a href="New Collections.html">
+
+                <button>View Collections</button>
+
+            </a>
+
+        </div>
+
+        <div class="introduction-right">
+
+            <img src="Images/Introduction Image.jpg" alt="Image Not Available" />
+
+        </div>
+
+    </div>
+<!-- MEN -->
+<div class="popular">
+    <h1>Popular In Men</h1>
+
+    <div class="items">
+
+        <div class="item" data-id="1" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-1 (1).jpg" />
+            <p>Classic Cotton T-shirt</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="2" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-2.jpg" />
+            <p>Formal White Shirt</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="3" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-3.jpg" />
+            <p>Floral Casual Shirt</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="4" onclick="go_to_product_details(this)">
+            <img src="Images/Men-Dress-4.jpg" />
+            <p>Multicolor Casual Shirt</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- WOMEN -->
+<div class="popular">
+    <h1>Popular In Women</h1>
+
+    <div class="items">
+
+        <div class="item" data-id="13" onclick="go_to_product_details(this)">
+            <img src="Images/Women-Dress-1 (1).jpg" />
+            <p>Elegant Floral Dress</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="14" onclick="go_to_product_details(this)">
+            <img src="Images/Women-Dress-2.jpg" />
+            <p>Casual Summer Top</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="15" onclick="go_to_product_details(this)">
+            <img src="Images/Women-Dress-3.jpg" />
+            <p>Party Wear Stylish Dress</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="16" onclick="go_to_product_details(this)">
+            <img src="Images/Women-Dress-4.jpg" />
+            <p>Printed Long Kurti</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- KIDS -->
+<div class="popular">
+    <h1>Popular In Kids</h1>
+
+    <div class="items">
+
+        <div class="item" data-id="25" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-1 (1).jpg" />
+            <p>Cartoon Printed Kids T-shirt</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="26" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-2.jpg" />
+            <p>Kids Casual Check Shirt</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="27" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-3.jpg" />
+            <p>Kids Floral Summer Dress</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+        <div class="item" data-id="28" onclick="go_to_product_details(this)">
+            <img src="Images/Kids-Dress-4.jpg" />
+            <p>Kids Party Wear Outfit</p>
+            <div class="item-prices">
+                <div class="item-price-new">50 USD</div>
+                <div class="item-price-old">75 USD</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+    </div>
+
+    <div class="offer">
+
+        <div class="offer-left">
+
+            <h1>Exclusive Offers For You</h1>
+
+            <br /> <br />
+
+            <button onclick="offer()">Check Now</button>
+
+        </div>
+
+        <div class="offer-right">
+
+            <img src="Images/Diwali Offer.jpg" alt="Image Not Available" />
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <div class="footer-logo">
+
+            <img id='logo' src="Images/Logo.png" alt="Image Not Available" />
+
+            <p>OutfitHub</p>
+
+        </div>
+
+         <ul class='socials'>
+
+            <li>
+
+                <img src="Images/Instagram Logo.jpg" target="_blank"  href="https://www.instagram.com/accounts/login/?hl=en"/>
+
+            </li>
+
+            <li>
+
+                <img src="Images/Facebook Logo.jpg" target="_blank" href="https://www.facebook.com/" />
+
+            </li>
+
+            <li>
+
+                <img src="Images/Twitter Logo.jpg" target="_blank"  href="https://x.com/?lang=en" />
+
+            </li>
+
+        </ul>
+
+        <hr />
+
+        <p id='copyright'>© <a href="https://github.com//" target="_blank">subrahmanya</a></p>
+
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+
+<script>
+
+    function offer() {
+
+        let coupen = prompt("Please Enter Your Coupen Code Here!");
+
+        if (coupen != "") {
+
+            alert("Sorry! The Offer Expired!");
+
+        }
+
+    };
+
+</script>
+
+</html>
